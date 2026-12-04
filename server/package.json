@@ -10,11 +10,11 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "hono": "4.13.16"
+    "hono": "4.13.23"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261016.1",
+    "@cloudflare/workers-types": "^5.20261203.1",
     "typescript": "~6.0.3",
-    "wrangler": "^4.151.0"
+    "wrangler": "^4.171.0"
   }
 }
