@@ -14,7 +14,7 @@ yarn dev:server    # Backend dev server
 
 ```bash
 yarn build         # Build frontend
-yarn build:server  # Build backend
+yarn build:server  # Type-check backend (wrangler bundles it on deploy)
 yarn lint          # ESLint
 yarn format        # Prettier
 yarn deploy        # Deploy to dev

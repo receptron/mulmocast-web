@@ -470,7 +470,7 @@ yarn dev:server    # バックエンド (server)
 
 # ビルド
 yarn build         # フロントエンド
-yarn build:server  # バックエンド
+yarn build:server  # バックエンドの型検査（バンドルは deploy 時に wrangler が行う）
 
 # コード品質
 yarn lint          # ESLint
