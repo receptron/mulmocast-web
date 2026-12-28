@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev --config ../wrangler.jsonc",
-    "build": "tsc --noEmit",
+    "build": "wrangler deploy --dry-run --cwd .. --outdir server/dist",
+    "type-check": "tsc --noEmit",
     "deploy": "wrangler deploy --config ../wrangler.jsonc",
     "deploy-prod": "wrangler deploy --config ../wrangler.jsonc --name mulmocast-prod",
     "cf-typegen": "wrangler types"

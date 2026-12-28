@@ -1,3 +1,7 @@
 # yarn build:server always fails (#136)
 
-The root script calls a `build` script that the server package does not have. Add one that checks the types, because wrangler bundles the Worker on deploy, and run it in CI.
+The root script calls a `build` script that the server package does not have.
+
+- Take over `build` (a wrangler dry run, which deploys nothing) and `type-check` from the template repository.
+- Build the web part first, because wrangler reads `web/dist`.
+- Run both server scripts in CI.

@@ -37,4 +37,6 @@ jobs:
     - name: Build web
       run: yarn workspace mulmocast-web run build
     - name: Type check server
-      run: yarn build:server
+      run: yarn workspace mulmocast-server run type-check
+    - name: Build server
+      run: yarn workspace mulmocast-server run build
