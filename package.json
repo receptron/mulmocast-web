@@ -11,7 +11,7 @@
     "dev": "yarn workspace mulmocast-web run dev",
     "dev:server": "yarn workspace mulmocast-server run dev",
     "build": "yarn workspace mulmocast-web run build",
-    "build:server": "yarn workspace mulmocast-server run build",
+    "build:server": "yarn build && yarn workspace mulmocast-server run build",
     "deploy": "yarn workspace mulmocast-web run config:dev && VITE_GTAG=GTM-N6QMN3VF yarn workspace mulmocast-web run build && yarn workspace mulmocast-server run deploy",
     "deploy-prod": "yarn workspace mulmocast-web run config:prod && VITE_GTAG=GTM-W8L5QNPS yarn workspace mulmocast-web run build && yarn workspace mulmocast-server run deploy-prod && yarn workspace mulmocast-web run config:dev",
     "lint": "yarn workspace mulmocast-web run lint",
